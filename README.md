@@ -1,5 +1,4 @@
 # Paralel Konveks Poligon Kontrolü
-Program Java diliyle yazılmıştır. Aynı problem önce seri olarak çözülmüş, daha sonra Java `Thread` yapısı kullanılarak paralel hale getirilmiştir. Amaç, seri ve paralel çalışma sürelerini karşılaştırmak ve hızlanma katsayısını görmektir.
 
 ## Projenin Konusu
 
